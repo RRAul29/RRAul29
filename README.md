@@ -1,6 +1,6 @@
 ## Hi there 👋
 # 💫 About Me:
-🔭 I’m currently getting better at programming via a code camp<br>🌱 I’m currently learning more about JavaScript<br>💬 Ask me about anything, I'll try my best to help.<br>⚡ Fun fact, besides programming I like to play video games
+🔭 I’m currently getting better at programming via a code camp<br>🌱 I’m currently learning more about JavaScript<br>💬 Ask me about anything, I'll try my best to help<br>⚡ Fun fact, besides programming I like to play video games
 
 
 # 💻 Tech Stack:
